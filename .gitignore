@@ -1,0 +1,6 @@
+audio-source-helper-rs/target/
+audio-source-helper.exe
+*.exe
+*.pdb
+Thumbs.db
+desktop.ini
