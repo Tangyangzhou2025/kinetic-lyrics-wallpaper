@@ -1,5 +1,13 @@
 # Kinetic Lyrics · Wallpaper Engine 动态歌词壁纸
 
+## 🎬 演示视频
+
+[![点击播放演示视频](demo-poster.jpg)](demo.mp4)
+
+▶ **直接播放 / 下载：** [`demo.mp4`](demo.mp4)（1080p / 60 fps，约 38 MB）
+
+> 原视频约 125 MB，超过 GitHub 单文件 100 MB 的限制，仓库中为压缩后的 1080p 演示版本。
+
 这是一个给 **Wallpaper Engine** 使用的网页壁纸：**网页部分就是歌词壁纸本身（`index.html`）**，负责把正在播放的歌曲变成会动的歌词画面；附带一个 Rust 音频助手，让直接用 **Edge / Chromium** 打开同一张歌词网页时，也能识别播放器、取封面、代理歌词接口并接收系统音频频谱。
 
 > 说明：下文“网页代码”都指壁纸网页 `index.html`，不是普通网站；Wallpaper Engine 里音频律动由壁纸引擎原生接口提供，音频助手主要服务浏览器独立打开、媒体来源识别和歌词跨域代理。
@@ -8,6 +16,8 @@
 
 | 文件 | 作用 |
 | --- | --- |
+| `demo.mp4` | **演示视频（置顶）**：壁纸实际播放效果，1080p / 60 fps，约 38 MB |
+| `demo-poster.jpg` | 演示视频封面图（README 顶部点击播放用） |
 | `index.html` | **壁纸网页主体**：单文件 HTML + CSS + JavaScript，包含歌词动画、构图、转场、镜头、音频律动、情绪配色、背景、封面、设置小窗、本地歌曲和助手连接 |
 | `project.json` | Wallpaper Engine 项目配置：`type: "web"`，`supportsaudioprocessing: true` |
 | `audio-source-helper-rs/src/main.rs` | Rust 音频助手源码（v0.5.0） |
