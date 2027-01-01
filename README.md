@@ -2,10 +2,6 @@
 
 ## 🎬 演示视频
 
-<video controls poster="https://tangyangzhou2025.github.io/kinetic-lyrics-wallpaper/demo-poster.jpg" width="100%">
-  <source src="https://tangyangzhou2025.github.io/kinetic-lyrics-wallpaper/demo.mp4" type="video/mp4">
-</video>
-
 [![点击播放演示视频](https://tangyangzhou2025.github.io/kinetic-lyrics-wallpaper/demo-poster.jpg)](https://tangyangzhou2025.github.io/kinetic-lyrics-wallpaper/demo.mp4)
 
 ▶ **在线播放：** [点此直接在浏览器播放演示视频](https://tangyangzhou2025.github.io/kinetic-lyrics-wallpaper/demo.mp4)（1080p / 60 fps，约 38 MB）
