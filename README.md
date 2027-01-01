@@ -2,11 +2,11 @@
 
 ## 🎬 演示视频
 
-[![点击播放演示视频](https://tangyangzhou2025.github.io/kinetic-lyrics-wallpaper/demo-poster.jpg)](https://tangyangzhou2025.github.io/kinetic-lyrics-wallpaper/demo.mp4)
+[![演示视频预览（13 秒大图动图）](demo-preview.gif)](https://tangyangzhou2025.github.io/kinetic-lyrics-wallpaper/demo.mp4)
 
-▶ **在线播放：** [点此直接在浏览器播放演示视频](https://tangyangzhou2025.github.io/kinetic-lyrics-wallpaper/demo.mp4)（1080p / 60 fps，约 38 MB）
+▶ **完整视频（3 分 10 秒）：** [点此在线播放](https://tangyangzhou2025.github.io/kinetic-lyrics-wallpaper/demo.mp4)（1080p / 60 fps，约 38 MB）
 
-> 原视频约 125 MB，超过 GitHub 单文件 100 MB 的限制，仓库中为压缩后的 1080p 演示版本；GitHub 仓库页不直接预览大视频，因此通过 GitHub Pages 提供在线播放。
+> README 顶部为 13 秒大尺寸动图预览（960×540，约 8.5 MB），点击即可播放完整视频。原视频约 125 MB，超过 GitHub 单文件 100 MB 的限制，仓库中为压缩后的 1080p 演示版本；GitHub 仓库页不直接预览大视频，因此通过 GitHub Pages 提供完整视频在线播放。
 
 这是一个给 **Wallpaper Engine** 使用的网页壁纸：**网页部分就是歌词壁纸本身（`index.html`）**，负责把正在播放的歌曲变成会动的歌词画面；附带一个 Rust 音频助手，让直接用 **Edge / Chromium** 打开同一张歌词网页时，也能识别播放器、取封面、代理歌词接口并接收系统音频频谱。
 
@@ -16,8 +16,9 @@
 
 | 文件 | 作用 |
 | --- | --- |
-| `demo.mp4` | **演示视频（置顶）**：壁纸实际播放效果，1080p / 60 fps，约 38 MB |
-| `demo-poster.jpg` | 演示视频封面图（README 顶部点击播放用） |
+| `demo-preview.gif` | **演示动图（README 置顶）**：13 秒大尺寸循环预览，960×540，约 8.5 MB |
+| `demo.mp4` | **完整演示视频**：壁纸实际播放效果，1080p / 60 fps，约 38 MB |
+| `demo-poster.jpg` | 演示视频静态封面图 |
 | `index.html` | **壁纸网页主体**：单文件 HTML + CSS + JavaScript，包含歌词动画、构图、转场、镜头、音频律动、情绪配色、背景、封面、设置小窗、本地歌曲和助手连接 |
 | `project.json` | Wallpaper Engine 项目配置：`type: "web"`，`supportsaudioprocessing: true` |
 | `audio-source-helper-rs/src/main.rs` | Rust 音频助手源码（v0.5.0） |
